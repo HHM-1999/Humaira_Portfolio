@@ -3,6 +3,12 @@ body {
   scroll-behavior: smooth;
 }
 
+.container {
+  padding-right: 10px;
+  padding-left: 10px;
+  max-width: 1320px;
+}
+
 /* =========== menu bar ======== */
 .navbar {
   backdrop-filter: blur(10px);
@@ -411,6 +417,12 @@ hr {
   background: #333;
   color: #eee;
   margin-right: 10px;
+
+  /* Responsive behavior */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
 }
 
 .experience-card {
@@ -546,11 +558,11 @@ hr {
 /* grid */
 
 .skills-grid {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 20px;
-  max-width: 1100px;
   margin: auto;
+}
+
+.skills-grid .col-lg-2.col-6 {
+  padding-bottom: 10px;
 }
 
 /* card */
@@ -620,6 +632,10 @@ hr {
   position: relative;
   overflow: hidden;
   padding: 50px 0;
+}
+
+.navbar-toggler {
+  scroll-behavior: smooth;
 }
 
 /* grid bg */
@@ -886,5 +902,90 @@ footer {
   .counter-area {
     min-height: 120px;
     margin-bottom: 20px;
+  }
+
+  .profile-border img {
+    width: 100% !important;
+  }
+
+  .techName {
+    padding: 7px 10px;
+    font-size: 11px;
+    margin-right: 8px;
+  }
+
+  .card-title {
+    padding-left: 0;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 100%;
+    margin: 30px auto;
+    display: grid;
+  }
+
+  .contact-card {
+    margin-top: 15px;
+  }
+
+  #about .me-title {
+    font-size: 45px;
+  }
+
+  .projects .title {
+    font-size: 45px;
+  }
+
+  #projects .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+  }
+
+  .projects .content h3 {
+    font-size: 17px;
+  }
+
+  #skills .title {
+    font-size: 45px;
+  }
+
+  .skills-section {
+    padding: 50px 20px;
+  }
+
+  #experience .me-title {
+    font-size: 45px;
+  }
+
+  #experience .col-lg-10.m-auto .card-title {
+    padding-left: 24px !important;
+  }
+
+  #experience .text-muted {
+    padding-left: 24px !important;
+  }
+
+  .contact-section {
+    padding: 50px 0px;
+  }
+
+  .contact-title {
+    font-size: 45px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .techName {
+    border-radius: 3px;
+    margin-right: 6px;
+    padding: 6px 8px;
+    font-size: 10px;
+    margin-bottom: 6px;
   }
 }

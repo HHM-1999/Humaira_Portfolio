@@ -57,40 +57,43 @@ const projects = [
 export default function ProjectsSection() {
   return (
     <section className="projects" id="projects">
-      <h2 className="title">Selected Projects</h2>
-      <p className="subtitle">
-        Blending design and development to create fast, modern web experiences
-      </p>
-      <div className="grid">
-        {projects.map((p, i) => (
-          <div className="card" key={i}>
+      <div className="container">
+        <h2 className="title">Selected Projects</h2>
+        <p className="subtitle">
+          Blending design and development to create fast, modern web experiences
+        </p>
+        <div className="grid">
+          {projects.map((p, i) => (
+            <div className="card" key={i}>
 
-            {p.featured && (
-              <div className="badge">Featured</div>
-            )}
+              {p.featured && (
+                <div className="badge">Featured</div>
+              )}
 
-            <Image src={p.img} className="img-fluid" width={"100%"} height={"100%"} alt={p.title} title={p.title} />
+              <Image src={p.img} className="img-fluid" width={"100%"} height={"100%"} alt={p.title} title={p.title} />
 
-            <div className="content">
-              <h3>{p.title}</h3>
-              {/* <p>{p.desc}</p> */}
+              <div className="content">
+                <h3>{p.title}</h3>
+                {/* <p>{p.desc}</p> */}
 
-              <div className="tags">
-                {p.tags.map((t, k) => (
-                  <span key={k}>{t}</span>
-                ))}
+                <div className="tags">
+                  {p.tags.map((t, k) => (
+                    <span key={k}>{t}</span>
+                  ))}
+                </div>
+
+                {p.sitelink && (
+                  <Link href={p.sitelink} target="_blank" rel="noopener noreferrer">
+                    <div className="code">View Site</div>
+                  </Link>
+                )}
               </div>
 
-              {p.sitelink && (
-                <Link href={p.sitelink} target="_blank" rel="noopener noreferrer">
-                  <div className="code">View Site</div>
-                </Link>
-              )}
             </div>
-
-          </div>
-        ))}
+          ))}
+        </div>
       </div>
+
 
     </section>
   );

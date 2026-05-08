@@ -1,83 +1,60 @@
-[00:00:00.789] Server  LOG     ✓ Ready in 581ms
-[00:00:03.872] Server  ERROR   ⨯ ./components/Hero.jsx:1:1
-Module not found: Can't resolve './cv.pdf'
-> 1 | import cv from './cv.pdf';
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  2 |
-  3 | export default function Hero() {
-  4 |   return (
+[00:00:01.620] Server  LOG     ✓ Ready in 1396ms
+[00:00:24.383] Server  ERROR   Style property values shouldn't contain a semicolon. Try "fontFamily: "Rubik Burned", system-ui" instead.
+[00:00:24.896] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:25.024] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:01:55.173] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:05:21.285] Server  LOG     ✓ Compiled in 74ms
+[00:10:09.630] Server  LOG     ✓ Compiled in 9ms
+[00:10:49.618] Server  LOG     ✓ Compiled in 10ms
+[00:12:07.036] Server  LOG     ✓ Compiled in 12ms
+[00:14:17.015] Server  LOG     ✓ Compiled in 11ms
+[00:14:45.819] Server  LOG     ✓ Compiled in 11ms
+[00:17:01.241] Server  LOG     ✓ Compiled in 157ms
+[00:17:40.757] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
 
+Check the top-level render call using <div>. 
+[00:19:56.860] Server  LOG     ✓ Compiled in 16ms
+[00:23:35.892] Server  LOG     ✓ Compiled in 16ms
+[00:24:56.620] Server  LOG     ✓ Compiled in 12ms
+[00:30:04.451] Server  LOG     ✓ Compiled in 19ms
+[00:31:16.177] Server  LOG     ✓ Compiled in 17ms
+[00:31:51.835] Server  LOG     ✓ Compiled in 11ms
+[00:32:56.119] Server  LOG     ✓ Compiled in 20ms
+[00:33:39.361] Server  LOG     ✓ Compiled in 10ms
+[00:34:05.377] Server  LOG     ✓ Compiled in 14ms
+[00:35:06.047] Server  LOG     ✓ Compiled in 15ms
+[00:36:03.637] Server  LOG     ✓ Compiled in 13ms
+[00:37:22.004] Server  LOG     ✓ Compiled in 11ms
+[00:38:02.443] Server  LOG     ✓ Compiled in 30ms
+[00:38:05.128] Browser ERROR   ./app/globals.css:957:3
+Parsing CSS source code failed
+  955 |   #experience .card-title {
+  956 |     pl24px
+> 957 |   }
+      |   ^
+  958 |
+  959 |   .contact-section {
+  960 |     padding: 50px 0px;
 
-
-Import trace:
-  Server Component:
-    ./components/Hero.jsx
-    ./app/page.js
-
-https://nextjs.org/docs/messages/module-not-found
-
-
-[00:00:06.226] Browser ERROR   ./components/Hero.jsx:1:1
-Module not found: Can't resolve './cv.pdf'
-> 1 | import cv from './cv.pdf';
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  2 |
-  3 | export default function Hero() {
-  4 |   return (
-
-Import trace:
-  Server Component:
-    ./components/Hero.jsx
-    ./app/page.js
-
-https://nextjs.org/docs/messages/module-not-found
-[00:00:06.226] Browser ERROR   ./components/Hero.jsx:1:1
-Module not found: Can't resolve './cv.pdf'
-> 1 | import cv from './cv.pdf';
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  2 |
-  3 | export default function Hero() {
-  4 |   return (
-
-Import trace:
-  Server Component:
-    ./components/Hero.jsx
-    ./app/page.js
-
-https://nextjs.org/docs/messages/module-not-found
-[00:00:06.226] Browser ERROR   uncaughtError: Error: ./components/Hero.jsx:1:1
-Module not found: Can't resolve './cv.pdf'
-> 1 | import cv from './cv.pdf';
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  2 |
-  3 | export default function Hero() {
-  4 |   return (
-
-
+Unexpected end of input
 
 Import trace:
-  Server Component:
-    ./components/Hero.jsx
-    ./app/page.js
-
-https://nextjs.org/docs/messages/module-not-found
-
-
-[00:00:06.226] Browser ERROR   ./components/Hero.jsx:1:1
-Module not found: Can't resolve './cv.pdf'
-> 1 | import cv from './cv.pdf';
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  2 |
-  3 | export default function Hero() {
-  4 |   return (
-
-Import trace:
-  Server Component:
-    ./components/Hero.jsx
-    ./app/page.js
-
-https://nextjs.org/docs/messages/module-not-found
-[00:00:27.473] Server  ERROR   Style property values shouldn't contain a semicolon. Try "fontFamily: "Rubik Burned", system-ui" instead.
-[00:00:27.787] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:29.681] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:00:36.199] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.js [Server Component]
+[00:38:11.406] Server  LOG     ✓ Compiled in 13ms
+[00:39:19.565] Server  LOG     ✓ Compiled in 19ms
+[00:41:23.955] Server  LOG     ✓ Compiled in 15ms
+[00:41:31.209] Server  LOG     ✓ Compiled in 9ms
+[00:42:18.008] Server  LOG     ✓ Compiled in 15ms
+[00:43:23.988] Server  LOG     ✓ Compiled in 8ms
+[00:48:51.453] Server  LOG     ✓ Compiled in 95ms
+[00:49:32.905] Server  LOG     ✓ Compiled in 33ms
+[00:49:38.331] Browser WARN    Image with src "/_next/static/media/favicon.7399839b.ico" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:52:35.582] Server  LOG     ✓ Compiled in 20ms
+[00:52:48.992] Browser ERROR   unhandledRejection: ChunkLoadError: Failed to load chunk /_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js from module [turbopack]/browser/dev/hmr-client/hmr-client.ts [app-client] (ecmascript, async loader)
+[00:55:20.683] Server  LOG     ✓ Compiled in 20ms
+[00:55:26.909] Server  LOG     ✓ Compiled in 12ms
+[00:55:31.125] Browser WARN    Image with src "/_next/static/media/favicon.7399839b.ico" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
