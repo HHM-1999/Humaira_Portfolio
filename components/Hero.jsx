@@ -9,10 +9,10 @@ export default function Hero() {
         </div> */}
 
         <h1 className="hero-title">
-          <span className="gradient-text" style={{ fontFamily: '"Rubik Burned", system-ui;' }}>React and Next js Developer</span>
+          <span className="gradient-text" style={{ fontFamily: '"Rubik Burned", system-ui' }}>React and Next js Developer</span>
           <br />
-          <span className="text-white" style={{ fontFamily: '"Rubik Burned", system-ui;' }}>& Creative </span>
-          <span className="gradient-text" style={{ fontFamily: '"Rubik Burned", system-ui;' }}>Coder</span>
+          <span className="text-white" style={{ fontFamily: '"Rubik Burned", system-ui' }}>& Creative </span>
+          <span className="gradient-text" style={{ fontFamily: '"Rubik Burned", system-ui' }}>Coder</span>
         </h1>
 
         <p className="hero-description mt-4">
