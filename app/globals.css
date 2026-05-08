@@ -1,7 +1,12 @@
+html {
+  overflow-x: hidden;
+}
+
 body {
   font-family: 'Segoe UI', sans-serif;
-  scroll-behavior: smooth;
-  overflow-x: unset;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
 }
 
 .container {
