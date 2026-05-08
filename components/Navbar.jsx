@@ -2,15 +2,30 @@
 
 import Image from "next/image"
 import Link from "next/link"
+import { useState } from "react"
 import logo from "../app/favicon.ico"
 
 export default function Navbar() {
+  const [openMenu, setOpenMenu] = useState(false)
+
+  const handleMenu = () => {
+    setOpenMenu(!openMenu)
+  }
+
+  const closeMenu = () => {
+    setOpenMenu(false)
+  }
+
   return (
     <nav className="navbar navbar-expand-lg fixed-top custom-navbar">
       <div className="container">
 
         {/* Logo */}
-        <Link className="navbar-brand d-flex align-items-center" href="/">
+        <Link
+          className="navbar-brand d-flex align-items-center"
+          href="/"
+          onClick={closeMenu}
+        >
           <div className="logo-circle me-2">
             <Image
               src={logo}
@@ -34,46 +49,81 @@ export default function Navbar() {
 
         {/* Toggle */}
         <button
-          className="navbar-toggler text-white"
+          className="navbar-toggler text-white border-0 shadow-none"
           type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navMenu"
-          aria-controls="navMenu"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
+          onClick={handleMenu}
         >
           ☰
         </button>
 
         {/* Menu */}
         <div
-          className="collapse navbar-collapse justify-content-end"
           id="navMenu"
+          className={`navbar-collapse justify-content-end ${openMenu ? "d-block" : "d-none"
+            } d-lg-flex`}
         >
           <ul className="navbar-nav nav-pill">
+
             <li className="nav-item">
-              <Link className="nav-link active" href="/">Home</Link>
+              <Link
+                className="nav-link active"
+                href="/"
+                onClick={closeMenu}
+              >
+                Home
+              </Link>
             </li>
 
             <li className="nav-item">
-              <Link className="nav-link" href="#about">About</Link>
+              <Link
+                className="nav-link"
+                href="#about"
+                onClick={closeMenu}
+              >
+                About
+              </Link>
             </li>
 
             <li className="nav-item">
-              <Link className="nav-link" href="#experience">Experience</Link>
+              <Link
+                className="nav-link"
+                href="#experience"
+                onClick={closeMenu}
+              >
+                Experience
+              </Link>
             </li>
 
             <li className="nav-item">
-              <Link className="nav-link" href="#skills">Skills</Link>
+              <Link
+                className="nav-link"
+                href="#skills"
+                onClick={closeMenu}
+              >
+                Skills
+              </Link>
             </li>
 
             <li className="nav-item">
-              <Link className="nav-link" href="#projects">Projects</Link>
+              <Link
+                className="nav-link"
+                href="#projects"
+                onClick={closeMenu}
+              >
+                Projects
+              </Link>
             </li>
 
             <li className="nav-item">
-              <Link className="nav-link" href="#contact">Contact</Link>
+              <Link
+                className="nav-link"
+                href="#contact"
+                onClick={closeMenu}
+              >
+                Contact
+              </Link>
             </li>
+
           </ul>
         </div>
 
