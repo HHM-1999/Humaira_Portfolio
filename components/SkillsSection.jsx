@@ -1,16 +1,59 @@
+"use client";
+
 import React from "react";
 
+
 const skills = [
-  { name: "Next.js", percent: 90 },
-  { name: "React", percent: 95 },
-  { name: "TypeScript", percent: 80 },
-  { name: "Tailwind CSS", percent: 85 },
-  { name: "Bootstrap CSS", percent: 95 },
-  { name: "JavaScript", percent: 95 },
-  { name: "HTML", percent: 100 },
-  { name: "CSS", percent: 100 },
-  { name: "Git", percent: 80 },
-  { name: "Node.js", percent: 85 },
+  {
+    name: "Next.js",
+    icon: "fa-brands fa-nextjs",
+    color: "#000000",
+  },
+  {
+    name: "React",
+    icon: "fa-brands fa-react",
+    color: "#61DBFB",
+  },
+  {
+    name: "TypeScript",
+    icon: "fa-brands fa-js",
+    color: "#3178C6",
+  },
+  {
+    name: "Tailwind CSS",
+    icon: "fa-solid fa-wind",
+    color: "#38BDF8",
+  },
+  {
+    name: "Bootstrap",
+    icon: "fa-brands fa-bootstrap",
+    color: "#7952B3",
+  },
+  {
+    name: "JavaScript",
+    icon: "fa-brands fa-js",
+    color: "#F7DF1E",
+  },
+  {
+    name: "HTML",
+    icon: "fa-brands fa-html5",
+    color: "#E34F26",
+  },
+  {
+    name: "CSS",
+    icon: "fa-brands fa-css3-alt",
+    color: "#1572B6",
+  },
+  {
+    name: "Git",
+    icon: "fa-brands fa-git-alt",
+    color: "#F05032",
+  },
+  {
+    name: "Node.js",
+    icon: "fa-brands fa-node-js",
+    color: "#339933",
+  },
 ];
 
 export default function SkillsSection() {
@@ -21,58 +64,28 @@ export default function SkillsSection() {
         <div className="glow glow2"></div>
 
         <h2 className="title">Skills & Technologies</h2>
+
         <p className="subtitle">
           The magical tools I use to bring <b>ideas to life</b>
         </p>
 
-        <div className="skills-grid">
-          <div className="row">
-            {skills.map((s, i) => (
-              <div className="col-lg-2 col-6" key={i}>
-                <div className="skill-card">
-                  <div className="icon">⚙️</div>
+        <div className="skills-slider">
+          <div className="slider-track">
+            {[...skills, ...skills].map((skill, i) => (
+              <div className="skill-item" key={i}>
+                <div className="skill-logo">
+                  <i
+                    className={skill.icon}
+                    style={{ color: skill.color }}
+                  ></i>
 
-                  <div className="skill-name">{s.name}</div>
-
-                  <div className="bar">
-                    <div
-                      className="fill"
-                      style={{ width: s.percent + "%" }}
-                    ></div>
-                  </div>
+                  <span>{skill.name}</span>
                 </div>
               </div>
-
             ))}
           </div>
-
         </div>
-
-        <div className="stats">
-          <div className="stat-box">
-            <h3>12+</h3>
-            <p>Technologies</p>
-          </div>
-
-          <div className="stat-box">
-            <h3>25+</h3>
-            <p>Projects</p>
-          </div>
-
-          <div className="stat-box">
-            <h3>3+</h3>
-            <p>Experience</p>
-          </div>
-
-          <div className="stat-box">
-            <h3>∞</h3>
-            <p>Coffee Cups</p>
-          </div>
-        </div>
-
       </div>
-
-
     </section>
   );
 }
