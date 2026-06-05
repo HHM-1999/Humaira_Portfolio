@@ -1,12 +1,13 @@
 "use client";
 
+import Image from "next/image";
 import React from "react";
-
+import nextLogo from "../public/nextjsLogo.png";
 
 const skills = [
   {
     name: "Next.js",
-    icon: "fa-brands fa-nextjs",
+    image: nextLogo,
     color: "#000000",
   },
   {
@@ -74,10 +75,20 @@ export default function SkillsSection() {
             {[...skills, ...skills].map((skill, i) => (
               <div className="skill-item" key={i}>
                 <div className="skill-logo">
-                  <i
-                    className={skill.icon}
-                    style={{ color: skill.color }}
-                  ></i>
+                  {skill.image ? (
+                    <Image
+                      src={skill.image}
+                      alt={skill.name}
+                      width={40}
+                      height={40}
+                      style={{ filter: "drop-shadow(0 0 2px rgba(0,0,0,0.5))", paddingRight: "5px" }}
+                    />
+                  ) : (
+                    <i
+                      className={skill.icon}
+                      style={{ color: skill.color }}
+                    />
+                  )}
 
                   <span>{skill.name}</span>
                 </div>

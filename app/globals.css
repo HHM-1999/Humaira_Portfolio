@@ -117,7 +117,7 @@ body {
   position: relative;
   overflow: hidden;
   display: flex;
-  justify-content: end;
+  justify-content: center;
 }
 
 .profile-border::before {
@@ -158,7 +158,7 @@ body {
   }
 }
 
-.profile-border img{
+.profile-border img {
   width: 350px;
   height: 100%;
 }
@@ -302,6 +302,11 @@ body {
 .about-section {
   background: #000;
   background: linear-gradient(90deg, rgba(0, 0, 0, 1) 0%, rgba(51, 51, 51, 1) 100%, rgba(64, 64, 64, 1) 50%);
+}
+
+.about-desc {
+  margin: auto;
+  padding-left: 60px;
 }
 
 .about-desc p {
@@ -665,16 +670,17 @@ hr {
 }
 
 .skill-logo {
-	border: 1px solid #e2e8f09c;
-	border-radius: 10px;
-	align-items: center;
-	gap: 5px;
-	min-width: 200px;
-	padding: 15px 25px;
-	transition: all 2s;
-	display: flex;
-	box-shadow: inset 0 30px 60px -12px #32325d40, inset 0 18px 36px -18px #0000004d;
+  border: 1px solid #e2e8f09c;
+  border-radius: 10px;
+  align-items: center;
+  gap: 5px;
+  min-width: 200px;
+  padding: 20px 25px;
+  transition: all 2s;
+  display: flex;
+  box-shadow: inset 0 30px 60px -12px #32325d40, inset 0 18px 36px -18px #0000004d;
 }
+
 /* .skill-logo:hover {
   transform: translateY(-5px);
   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
@@ -720,7 +726,7 @@ hr {
 } */
 
 /* .title { */
-  /* font-size: 42px;
+/* font-size: 42px;
   font-weight: 800;
   text-align: center;
   color: #0f172a;
@@ -755,12 +761,15 @@ hr {
   flex: 0 0 auto;
   padding: 0 18px;
 }
+
 .skill-logo:hover {
   border-color: #00D2FF;
 }
+
 .skill-logo i {
   font-size: 34px;
 }
+
 @keyframes scroll {
   0% {
     transform: translateX(0);
@@ -781,9 +790,9 @@ hr {
 }
 
 .glow1 {
-  top: -50px;
-  left: -50px;
-  background: #38bdf8;
+  background: #9838f8;
+  top: -45px;
+  left: -45px;
 }
 
 .glow2 {
