@@ -1,1755 +1,1708 @@
-[00:00:00.930] Server  LOG     ✓ Ready in 703ms
-[00:00:23.070] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:23.070] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:00:23.149] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:23.194] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:23.332] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:23.334] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:00:23.811] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:00:24.297] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:04:55.151] Server  LOG     ✓ Compiled in 61ms
-[00:05:00.933] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:05:01.087] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:05:17.908] Server  LOG     ✓ Compiled in 11ms
-[00:05:32.923] Server  LOG     ✓ Compiled in 10ms
-[00:06:14.210] Server  LOG     ✓ Compiled in 12ms
-[00:09:52.341] Server  LOG     ✓ Compiled in 120ms
-[00:11:02.711] Server  LOG     ✓ Compiled in 25ms
-[00:11:41.792] Server  LOG     ✓ Compiled in 10ms
-[00:12:26.909] Server  LOG     ✓ Compiled in 7ms
-[00:13:25.779] Server  LOG     ✓ Compiled in 24ms
-[00:13:31.334] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:15:00.851] Server  LOG     ✓ Compiled in 170ms
-[00:16:04.922] Server  LOG     ✓ Compiled in 17ms
-[00:16:32.134] Server  LOG     ✓ Compiled in 12ms
-[00:16:33.259] Browser ERROR   uncaughtError: TypeError: Image constructor: 'new' is required
-[00:16:37.368] Server  ERROR   ⨯ ReferenceError: Image is not defined
-[00:16:37.533] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:16:37.663] Browser ERROR   uncaughtError: TypeError: Image constructor: 'new' is required
-[00:17:04.701] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
-[00:17:04.719] Server  LOG     ✓ Compiled in 89ms
-[00:17:04.894] Server  ERROR   An empty string ("") was passed to the src attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to src instead of an empty string.
-[00:17:04.894] Server  ERROR   An empty string ("") was passed to the src attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to src instead of an empty string.
-[00:17:05.113] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:17:06.031] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
-[00:17:06.031] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
-[00:17:06.031] Browser ERROR   Image is missing required "src" property: <img>
-[00:17:06.031] Browser ERROR   Image is missing required "src" property: <img>
-[00:17:07.081] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:17:10.562] Browser WARN    Image with src "/_next/static/media/favicon.7399839b.ico" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
-Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
-[00:17:12.074] Server  ERROR   An empty string ("") was passed to the src attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to src instead of an empty string.
-[00:17:12.074] Server  ERROR   An empty string ("") was passed to the src attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to src instead of an empty string.
-[00:17:12.269] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:17:12.396] Browser WARN    Image with src "/_next/static/media/favicon.7399839b.ico" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
-Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
-[00:17:12.396] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
-[00:17:12.396] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
-[00:17:12.396] Browser ERROR   Image is missing required "src" property: <img>
-[00:17:12.396] Browser ERROR   Image is missing required "src" property: <img>
-[00:17:12.396] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:17:20.917] Server  ERROR   An empty string ("") was passed to the src attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to src instead of an empty string.
-[00:17:20.917] Server  ERROR   An empty string ("") was passed to the src attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to src instead of an empty string.
-[00:17:21.098] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:17:21.223] Browser WARN    Image with src "/_next/static/media/favicon.7399839b.ico" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
-Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
-[00:17:21.223] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
-[00:17:21.223] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
-[00:17:21.223] Browser ERROR   Image is missing required "src" property: <img>
-[00:17:21.223] Browser ERROR   Image is missing required "src" property: <img>
-[00:17:21.223] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:18:15.245] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
-  6 |
-
+[00:00:01.923] Server  LOG     ✓ Ready in 1645ms
+[00:00:29.924] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:31.907] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:00:37.747] Browser WARN    Image with src "/_next/static/media/nextjsLogo.83aa51fc.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:01:52.051] Server  LOG     ✓ Compiled in 55ms
+[00:03:16.719] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:16.839] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <head>
+                          <body
+-                           data-new-gr-c-s-check-loaded="8.941.0"
+-                           data-gr-ext-installed=""
+                          >
+                  ...
+
+[00:03:16.839] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:03:16.839] Browser WARN    Image with src "/_next/static/media/nextjsLogo.83aa51fc.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:03:22.672] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:22.787] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:03:22.787] Browser WARN    Image with src "/_next/static/media/nextjsLogo.83aa51fc.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:05:11.080] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:11.209] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:05:11.209] Browser WARN    Image with src "/_next/static/media/nextjsLogo.83aa51fc.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:08:52.107] Browser ERROR   ./components/ExperienceSection.jsx:39:61
+Parsing ecmascript source code failed
+  37 |             "Contributed to stand-ups and async GitHub reviews"
+  38 |         ],
+> 39 |         tags: ["HTML", "Css", "Javascript", "Bootstrap", "" "React.js", "RESTful APIs", "GitHub"]
+     |                                                             ^^^^^^^^^^
+  40 |     },
+  41 |     // Add more experiences as needed
+  42 | ];
+
+Expected ',', got 'string literal'
+
+Import trace:
+  Server Component:
+    ./components/ExperienceSection.jsx
+    ./app/page.js
+[00:14:52.410] Server  LOG     ✓ Compiled in 96ms
+[00:17:09.298] Server  ERROR   ⨯ ReferenceError: Link is not defined
+[00:17:10.170] Browser ERROR   uncaughtError: ReferenceError: Link is not defined
+[00:17:23.265] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:25.197] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:17:39.882] Browser WARN    Image with src "/_next/static/media/nextjsLogo.83aa51fc.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:21:58.726] Server  LOG     ✓ Compiled in 44ms
+[01:22:43.177] Server  LOG     ✓ Compiled in 48ms
+[01:23:59.122] Server  LOG     ✓ Compiled in 47ms
+[01:24:04.512] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:24:06.081] Browser WARN    Image with src "/_next/static/media/nextjsLogo.83aa51fc.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:24:08.316] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:25:37.481] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:25:37.590] Browser WARN    Image with src "/_next/static/media/nextjsLogo.83aa51fc.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:26:54.808] Browser ERROR   Invalid DOM property `%s`. Did you mean `%s`? class className
+[01:27:09.006] Server  LOG     ✓ Compiled in 106ms
+[01:27:36.976] Server  LOG     ✓ Compiled in 32ms
+[01:27:46.234] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:27:46.378] Browser WARN    Image with src "/_next/static/media/nextjsLogo.83aa51fc.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:28:48.025] Server  LOG     ✓ Compiled in 103ms
+[01:28:58.937] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:28:59.080] Browser WARN    Image with src "/_next/static/media/nextjsLogo.83aa51fc.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[01:39:26.046] Server  LOG     ✓ Compiled in 91ms
+[01:39:41.641] Server  LOG     ✓ Compiled in 9ms
+[01:39:45.252] Server  LOG     ✓ Compiled in 12ms
+[01:40:02.988] Server  LOG     ✓ Compiled in 15ms
+[01:41:01.270] Server  LOG     ✓ Compiled in 9ms
+[01:42:01.428] Server  LOG     ✓ Compiled in 49ms
+[01:45:19.072] Server  LOG     ✓ Compiled in 49ms
+[01:46:27.100] Server  LOG     ✓ Compiled in 41ms
+[01:46:38.117] Server  LOG     ✓ Compiled in 29ms
+[01:46:45.227] Server  LOG     ✓ Compiled in 27ms
+[01:47:06.670] Server  LOG     ✓ Compiled in 17ms
+[01:47:22.394] Server  LOG     ✓ Compiled in 17ms
+[01:48:37.863] Server  LOG     ✓ Compiled in 91ms
+[01:48:38.502] Browser ERROR   ./app/globals.css:994:20
+Parsing CSS source code failed
+  992 |
+  993 |   /* =================contact section============ */
+> 994 |   .contact-section {
+      |                    ^
+  995 |     /* min-height: 100vh; */
+  996 |     padding: 80px 0;
+  997 |     background: radial-gradient(circle at top, #0f0f1a, #050508);
 
+Unexpected token CurlyBracketBlock
 
 Import trace:
-  Server Component:
-    ./components/SkillsSection.jsx
-    ./app/page.js
-
-https://nextjs.org/docs/messages/module-not-found
-
-
-[00:18:15.246] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+  Client Component Browser:
+    ./app/globals.css [Client Component Browser]
+    ./app/layout.js [Server Component]
+[01:48:45.503] Server  LOG     ✓ Compiled in 62ms
+[01:48:59.729] Server  LOG     ✓ Compiled in 42ms
+[01:49:10.176] Server  LOG     ✓ Compiled in 14ms
+[01:49:23.635] Server  LOG     ✓ Compiled in 14ms
+[01:49:33.786] Server  LOG     ✓ Compiled in 13ms
+[02:07:56.544] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[02:09:12.434] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:09:12.609] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[02:09:49.856] Browser WARN    Image with src "/_next/static/media/nextjsLogo.83aa51fc.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[02:13:42.527] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:13:42.681] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[02:14:16.108] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:14:16.238] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[02:14:50.402] Server  LOG     ✓ Compiled in 191ms
+[02:15:20.632] Server  LOG     ✓ Compiled in 31ms
+[02:23:39.991] Server  LOG     ✓ Compiled in 229ms
+[02:23:40.967] Browser WARN    Image with src "/_next/static/media/1794994581870.57b413a9.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[02:26:01.295] Server  LOG     ✓ Compiled in 162ms
+[02:26:02.431] Browser WARN    Image with src "/_next/static/media/IMG_20261118_103824.a93c4805.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[02:26:18.938] Server  LOG     ✓ Compiled in 134ms
+[02:27:38.878] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.247] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.881] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.248] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.889] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.250] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.894] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.251] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.910] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.253] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.912] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.254] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.914] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.256] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.916] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.258] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.919] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.260] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.921] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.262] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.926] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.263] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.931] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.264] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.942] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.264] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.945] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.265] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.949] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.265] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.972] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.269] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.990] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.272] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.992] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.273] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.996] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.277] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:38.998] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.277] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:39.000] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.278] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:39.012] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.278] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:39.037] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.279] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:39.041] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.280] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:39.053] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.281] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:39.054] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.283] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:39.055] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.285] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:39.057] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.285] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:39.064] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.286] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:39.066] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:15.288] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:39.070] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
-
-
-[00:18:15.289] Server  LOG     ✓ Compiled in 39ms
-[00:18:16.241] Browser ERROR   ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/public/nextjsLogo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/public/nextjsLogo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
-  6 |
 
-Import trace:
-  Server Component:
-    ./components/SkillsSection.jsx
-    ./app/page.js
 
-https://nextjs.org/docs/messages/module-not-found
-[00:18:26.645] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:39.072] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.646] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:39.538] Server  LOG     ✓ Compiled in 1ms
+[02:27:41.525] Browser ERROR   ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
-
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
-
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
-
-
-[00:18:26.648] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:41.525] Browser ERROR   ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
-
-
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
-
-
-[00:18:26.648] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:52.100] Browser ERROR   ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
-
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
-
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
-
-
-[00:18:26.649] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:56.859] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.649] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:57.439] Browser ERROR   uncaughtError: Error: ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.651] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:57.608] Browser ERROR   ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
-
-
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
-
-
-[00:18:26.651] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:27:57.608] Browser ERROR   ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870.jpg'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
-
-
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
-
-
-[00:18:26.652] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:28:06.994] Server  LOG     ✓ Compiled in 154ms
+[02:28:07.757] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:28:13.541] Browser WARN    Image with src "/_next/static/media/nextjsLogo.83aa51fc.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[02:28:16.246] Browser WARN    Image with src "/_next/static/media/1794994581870.837a6e08.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[02:29:21.378] Server  LOG     ✓ Compiled in 117ms
+[02:29:22.394] Browser WARN    Image with src "/_next/static/media/1794994581870.57b413a9.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[02:37:31.386] Server  LOG     ✓ Compiled in 110ms
+[02:45:36.982] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.652] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:36.984] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.653] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:36.984] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.654] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:36.985] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.655] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:36.992] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.655] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:36.993] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.656] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:36.994] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.657] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:36.994] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.659] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:36.995] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.660] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:36.995] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.660] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:36.996] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.660] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:36.997] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.661] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:36.999] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.663] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:37.000] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.664] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:37.000] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.664] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:37.033] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.665] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:37.034] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.666] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:37.037] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.666] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:37.037] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.667] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:37.038] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.668] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:37.040] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.668] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:37.040] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.669] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:37.041] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:26.670] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:37.041] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
-
-
-[00:18:26.679] Server  LOG     ✓ Compiled in 18ms
-[00:18:27.646] Browser ERROR   ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
-  6 |
 
-Import trace:
-  Server Component:
-    ./components/SkillsSection.jsx
-    ./app/page.js
 
-https://nextjs.org/docs/messages/module-not-found
-[00:18:32.063] Server  ERROR   ⨯ ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:37.043] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:32.621] Browser ERROR   uncaughtError: Error: ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:37.044] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:32.621] Browser ERROR   ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
+[02:45:37.044] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
-Import trace:
-  Server Component:
-    ./components/SkillsSection.jsx
-    ./app/page.js
 
-https://nextjs.org/docs/messages/module-not-found
-[00:18:32.621] Browser ERROR   ./components/SkillsSection.jsx:3:1
-Module not found: Can't resolve '@/../public/nextjs-logo.png'
-  1 | "use client";
-  2 |
-> 3 | import nextLogo from "@/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  4 | import Image from "next/image";
-  5 | import React from "react";
-  6 |
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
-
-https://nextjs.org/docs/messages/module-not-found
-[00:18:43.077] Server  ERROR   ⨯ ./components
-Module not found: Can't resolve './../public/nextjs-logo.png'
-server relative imports are not implemented yet. Please try an import relative to the file you are importing from.
-
-
-https://nextjs.org/docs/messages/module-not-found
-
-
-[00:18:43.078] Server  ERROR   ⨯ ./components
-Module not found: Can't resolve './../public/nextjs-logo.png'
-server relative imports are not implemented yet. Please try an import relative to the file you are importing from.
-
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:43.078] Server  ERROR   ⨯ ./components/SkillsSection.jsx:5:1
-Module not found: Can't resolve '/../public/nextjs-logo.png'
-  3 | import Image from "next/image";
-  4 | import React from "react";
-> 5 | import nextLogo from "/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[02:45:37.044] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
-  7 | const skills = [
-  8 |   {
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:43.079] Server  ERROR   ⨯ ./components/SkillsSection.jsx:5:1
-Module not found: Can't resolve '/../public/nextjs-logo.png'
-  3 | import Image from "next/image";
-  4 | import React from "react";
-> 5 | import nextLogo from "/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[02:45:37.046] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
-  7 | const skills = [
-  8 |   {
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:43.079] Server  ERROR   ⨯ ./components/SkillsSection.jsx:5:1
-Module not found: Can't resolve '/../public/nextjs-logo.png'
-  3 | import Image from "next/image";
-  4 | import React from "react";
-> 5 | import nextLogo from "/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[02:45:37.046] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
-  7 | const skills = [
-  8 |   {
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:43.079] Server  ERROR   ⨯ ./components/SkillsSection.jsx:5:1
-Module not found: Can't resolve '/../public/nextjs-logo.png'
-  3 | import Image from "next/image";
-  4 | import React from "react";
-> 5 | import nextLogo from "/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[02:45:37.049] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
-  7 | const skills = [
-  8 |   {
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
 
 
-[00:18:43.758] Browser ERROR   ./components
-Module not found: Can't resolve './../public/nextjs-logo.png'
-server relative imports are not implemented yet. Please try an import relative to the file you are importing from.
-
-https://nextjs.org/docs/messages/module-not-found
-[00:18:43.758] Browser ERROR   ./components/SkillsSection.jsx:5:1
-Module not found: Can't resolve '/../public/nextjs-logo.png'
-  3 | import Image from "next/image";
-  4 | import React from "react";
-> 5 | import nextLogo from "/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[02:45:37.050] Server  ERROR   ⨯ ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
-  7 | const skills = [
-  8 |   {
-
-Import trace:
-  Server Component:
-    ./components/SkillsSection.jsx
-    ./app/page.js
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
-https://nextjs.org/docs/messages/module-not-found
-[00:18:50.421] Browser ERROR   ./components
-Module not found: Can't resolve './../public/nextjs-logo.png'
-server relative imports are not implemented yet. Please try an import relative to the file you are importing from.
 
-https://nextjs.org/docs/messages/module-not-found
-[00:18:50.421] Browser ERROR   ./components/SkillsSection.jsx:5:1
-Module not found: Can't resolve '/../public/nextjs-logo.png'
-  3 | import Image from "next/image";
-  4 | import React from "react";
-> 5 | import nextLogo from "/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  6 |
-  7 | const skills = [
-  8 |   {
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
-[00:18:50.421] Browser ERROR   ./components
-Module not found: Can't resolve './../public/nextjs-logo.png'
-server relative imports are not implemented yet. Please try an import relative to the file you are importing from.
 
-https://nextjs.org/docs/messages/module-not-found
-[00:18:50.421] Browser ERROR   ./components/SkillsSection.jsx:5:1
-Module not found: Can't resolve '/../public/nextjs-logo.png'
-  3 | import Image from "next/image";
-  4 | import React from "react";
-> 5 | import nextLogo from "/../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+[02:45:37.051] Server  LOG     ✓ Compiled in 136ms
+[02:45:38.881] Browser ERROR   ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
-  7 | const skills = [
-  8 |   {
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
-[00:18:56.151] Server  ERROR   ⨯ ./components/SkillsSection.jsx:5:1
-Module not found: Can't resolve '../public/nextjs-logo.png'
-  3 | import Image from "next/image";
-  4 | import React from "react";
-> 5 | import nextLogo from "../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[02:45:54.050] Browser ERROR   ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
-  7 | const skills = [
-  8 |   {
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
-
-
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
-
-
-[00:18:56.152] Server  ERROR   ⨯ ./components/SkillsSection.jsx:5:1
-Module not found: Can't resolve '../public/nextjs-logo.png'
-  3 | import Image from "next/image";
-  4 | import React from "react";
-> 5 | import nextLogo from "../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[02:45:59.079] Browser ERROR   ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
-  7 | const skills = [
-  8 |   {
-
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
-
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
-
-
-[00:18:56.153] Server  ERROR   ⨯ ./components/SkillsSection.jsx:5:1
-Module not found: Can't resolve '../public/nextjs-logo.png'
-  3 | import Image from "next/image";
-  4 | import React from "react";
-> 5 | import nextLogo from "../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[02:46:03.533] Browser ERROR   ./components/About.jsx:5:1
+Module not found: Can't resolve '../app/assets/media/1794994581870 2'
+  3 | import Image from 'next/image';
+  4 | import React, { useEffect, useState } from "react";
+> 5 | import profileimg from '../app/assets/media/1794994581870 2'; // your uploaded image
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   6 |
-  7 | const skills = [
-  8 |   {
+  7 | export default function AboutMe() {
+  8 |   const [years, setYears] = useState(0);
 
-
-
 Import trace:
   Server Component:
-    ./components/SkillsSection.jsx
+    ./components/About.jsx
     ./app/page.js
 
 https://nextjs.org/docs/messages/module-not-found
-
+[02:46:10.079] Server  LOG     ✓ Compiled in 124ms
+[02:46:54.719] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:46:54.934] Browser WARN    Image with src "/_next/static/media/1794994581870.2f72dd49.jpg" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[02:47:44.929] Server  LOG     ✓ Compiled in 46ms
+[02:47:57.129] Browser WARN    Image with src "/_next/static/media/nextjsLogo.83aa51fc.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[02:58:59.081] Server  LOG     ✓ Compiled in 42ms
+[02:59:08.485] Server  LOG     ✓ Compiled in 14ms
+[02:59:53.256] Server  LOG     ✓ Compiled in 89ms
+[03:00:29.558] Server  LOG     ✓ Compiled in 45ms
+[03:01:33.402] Server  LOG     ✓ Compiled in 78ms
+[03:01:50.593] Browser WARN    Image with src "/_next/static/media/nextjsLogo.83aa51fc.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[03:02:22.146] Server  LOG     ✓ Compiled in 79ms
+[03:02:26.731] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[03:02:46.027] Server  LOG     ✓ Compiled in 109ms
+[03:02:49.203] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[03:02:55.562] Server  LOG     ✓ Compiled in 105ms
+[03:02:58.630] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[03:02:58.768] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
 
-[00:18:56.156] Server  ERROR   ⨯ ./components/SkillsSection.jsx:5:1
-Module not found: Can't resolve '../public/nextjs-logo.png'
-  3 | import Image from "next/image";
-  4 | import React from "react";
-> 5 | import nextLogo from "../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  6 |
-  7 | const skills = [
-  8 |   {
-
-
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
 
-Import trace:
-  Server Component:
-    ./components/SkillsSection.jsx
-    ./app/page.js
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
 
-https://nextjs.org/docs/messages/module-not-found
+%s%s https://react.dev/link/hydration-mismatch 
 
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <head>
+                          <body
+-                           data-new-gr-c-s-check-loaded="8.941.0"
+-                           data-gr-ext-installed=""
+                          >
+                  ...
 
-[00:18:57.207] Browser ERROR   ./components/SkillsSection.jsx:5:1
-Module not found: Can't resolve '../public/nextjs-logo.png'
-  3 | import Image from "next/image";
-  4 | import React from "react";
-> 5 | import nextLogo from "../public/nextjs-logo.png";
-    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  6 |
-  7 | const skills = [
-  8 |   {
+[03:03:01.780] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[03:03:01.781] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
 
-Import trace:
-  Server Component:
-    ./components/SkillsSection.jsx
-    ./app/page.js
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
 
-https://nextjs.org/docs/messages/module-not-found
-[00:19:12.294] Server  LOG     ✓ Compiled in 15ms
-[00:19:12.509] Server  ERROR   An empty string ("") was passed to the src attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to src instead of an empty string.
-[00:19:12.510] Server  ERROR   An empty string ("") was passed to the src attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to src instead of an empty string.
-[00:19:12.727] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:19:13.654] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
-[00:19:13.654] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
-[00:19:13.654] Browser ERROR   Image is missing required "src" property: <img>
-[00:19:13.654] Browser ERROR   Image is missing required "src" property: <img>
-[00:19:14.692] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:19:21.581] Browser WARN    Image with src "/_next/static/media/favicon.7399839b.ico" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
-Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
-[00:22:11.715] Server  ERROR   An empty string ("") was passed to the src attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to src instead of an empty string.
-[00:22:11.717] Server  ERROR   An empty string ("") was passed to the src attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to src instead of an empty string.
-[00:22:11.936] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:22:12.082] Browser WARN    Image with src "/_next/static/media/favicon.7399839b.ico" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
-Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
-[00:22:12.082] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
-[00:22:12.082] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
-[00:22:12.082] Browser ERROR   Image is missing required "src" property: <img>
-[00:22:12.082] Browser ERROR   Image is missing required "src" property: <img>
-[00:22:12.082] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:22:21.224] Server  ERROR   An empty string ("") was passed to the src attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to src instead of an empty string.
-[00:22:21.226] Server  ERROR   An empty string ("") was passed to the src attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to src instead of an empty string.
-[00:22:21.400] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:22:21.531] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
-[00:22:21.531] Browser WARN    Image with src "/_next/static/media/favicon.7399839b.ico" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
-Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
-[00:22:21.531] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
-[00:22:21.531] Browser ERROR   Image is missing required "src" property: <img>
-[00:22:21.531] Browser ERROR   Image is missing required "src" property: <img>
-[00:22:21.531] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:22:38.251] Server  LOG     ✓ Compiled in 12ms
-[00:22:47.915] Server  LOG     ✓ Compiled in 6ms
-[00:23:01.319] Server  LOG     ✓ Compiled in 7ms
-[00:23:05.967] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:23:06.114] Browser WARN    Image with src "/_next/static/media/favicon.7399839b.ico" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
-Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
-[00:23:06.114] Browser WARN    Image with src "/_next/static/media/profileimg.d4d224b4.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:24:15.808] Server  LOG     ✓ Compiled in 11ms
-[00:24:35.093] Server  LOG     ✓ Compiled in 5ms
-[00:24:38.423] Server  LOG     ✓ Compiled in 16ms
-[00:24:38.519] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
 
-If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true s s true s
-[00:24:40.397] Server  ERROR   Received `true` for a non-boolean attribute `s`.
+%s%s https://react.dev/link/hydration-mismatch 
 
-If you want to write it to the DOM, pass a string instead: s="true" or s={value.toString()}.
-[00:24:40.616] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:24:40.777] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.js">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <head>
+                          <body
+-                           data-new-gr-c-s-check-loaded="8.941.0"
+-                           data-gr-ext-installed=""
+                          >
+                  ...
 
-If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true s s true s
-[00:24:40.778] Browser WARN    Image with src "/_next/static/media/nextjsLogo.83aa51fc.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
-[00:24:53.597] Server  LOG     ✓ Compiled in 16ms
-[00:26:15.806] Server  LOG     ✓ Compiled in 25ms
+[03:04:21.547] Server  LOG     ✓ Compiled in 81ms
+[03:04:25.211] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[03:04:39.539] Browser WARN    Image with src "/_next/static/media/nextjsLogo.83aa51fc.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[03:17:50.570] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[03:17:50.806] Browser WARN    Image with src "/_next/static/media/nextjsLogo.83aa51fc.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.

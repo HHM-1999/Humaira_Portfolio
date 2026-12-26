@@ -30,13 +30,13 @@ const projects = [
     // desc: "Docker based project with NGINX and WordPress",
     tags: ["React.js", "Bootstrap", "React Router", "React Context API", "React Hooks"],
     img: deshkal,
+    sitelink: "https://deshkalnews.com/",
   },
   {
-    title: "Deshkal.com",
-    // desc: "Internet Relay Chat server project",
+    title: "Bangla.Deshkal.com",
     tags: ["React.js", "Bootstrap", "React Router", "React Context API", "React Hooks"],
     img: banglaDeshkal,
-    sitelink: "https://deshkalnews.com/",
+    sitelink: "https://bangla.deshkalnews.com/",
   },
   {
     title: "Channel24bd.tv",
@@ -81,12 +81,13 @@ export default function ProjectsSection() {
                     <span key={k}>{t}</span>
                   ))}
                 </div>
-
-                {p.sitelink && (
-                  <Link href={p.sitelink} target="_blank" rel="noopener noreferrer">
-                    <div className="code">View Site</div>
-                  </Link>
-                )}
+                <div className="projectlinks">
+                  {p.sitelink && (
+                    <Link href={p.sitelink} target="_blank" rel="noopener noreferrer" className="code">
+                      <span>View Site</span>
+                    </Link>
+                  )}
+                </div>
               </div>
 
             </div>

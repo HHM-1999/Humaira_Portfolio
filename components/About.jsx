@@ -2,7 +2,7 @@
 "use client"
 import Image from 'next/image';
 import React, { useEffect, useState } from "react";
-import profileimg from '../app/assets/media/profileimg.png'; // your uploaded image
+import profileimg from '../app/assets/media/1794994581870.jpg'; // your uploaded image
 
 export default function AboutMe() {
   const [years, setYears] = useState(0);
@@ -48,7 +48,7 @@ export default function AboutMe() {
 
         <div className="row gx-0">
           {/* Text content */}
-          <div className="col-lg-7">
+          <div className="col-lg-7 order-2 order-lg-1">
             <div className="about-desc">
               <p>
                 Creating dynamic news and content platforms using React.js and Next.js is my specialty. I focus on building API-driven applications with category-based routing, lazy loading, and interactive UI components. My projects often include scroll-based metadata updates, skeleton loaders, and real-time social share features to enhance user engagement on high-traffic websites.
@@ -60,25 +60,27 @@ export default function AboutMe() {
                 To expand my capabilities, I am also developing backend skills in Laravel, aiming to deliver complete full-stack web solutions. My goal is to create scalable, reliable, and user-friendly applications that solve real-world problems.
               </p>
             </div>
-            <div className="row gx-4 mt-4">
-              <div className="col-lg-6 col-6 text-start">
-                <div className="counter-area">
-                  <h4 className="text-white">{years}+</h4>
-                  <p>Years Experience</p>
+            <div className="exp-section">
+              <div className="row gx-4 mt-4">
+                <div className="col-lg-6 col-6 text-start">
+                  <div className="counter-area">
+                    <h4 className="text-white">{years}+</h4>
+                    <p>Years Experience</p>
+                  </div>
                 </div>
-              </div>
-              <div className="col-lg-6 col-6">
-                <div className="counter-area">
-                  <h4>{projects}+</h4>
-                  <p>Projects Completed</p>
-                </div>
+                <div className="col-lg-6 col-6">
+                  <div className="counter-area">
+                    <h4>{projects}+</h4>
+                    <p>Projects Completed</p>
+                  </div>
 
+                </div>
               </div>
             </div>
           </div>
 
           {/* Image */}
-          <div className="col-lg-5 text-center">
+          <div className="col-lg-5 text-center order-1 order-lg-2">
             <div className="profile-border" >
               <Image
                 src={profileimg}

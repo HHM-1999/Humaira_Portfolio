@@ -13367,7 +13367,7 @@ body {
   color: #fff;
   cursor: pointer;
   z-index: 999;
-  background: orange;
+  background: #c700ff;
   border: none;
   border-radius: 50%;
   width: 50px;
@@ -13479,7 +13479,7 @@ body {
 }
 
 .profile-border img {
-  width: 350px;
+  width: 375px;
   height: 100%;
 }
 
@@ -13619,6 +13619,10 @@ body {
   line-height: 28px;
 }
 
+.exp-section {
+  padding-left: 60px;
+}
+
 .counter-area {
   border-radius: 10px;
   padding: 10px 5px 2px 20px;
@@ -13729,6 +13733,7 @@ hr {
   border-radius: 4px;
   justify-content: center;
   align-items: center;
+  margin-top: 10px;
   margin-right: 10px;
   padding: 8px 12px;
   font-size: 12px;
@@ -13790,10 +13795,11 @@ hr {
   }
 }
 
-.text-info {
+.text-info a {
   --bs-text-opacity: 1;
   padding-top: 5px;
   padding-left: 24px;
+  text-decoration: none;
   color: #9352e2 !important;
 }
 
@@ -13951,6 +13957,15 @@ hr {
 
   .skill-logo span {
     font-size: 18px;
+  }
+
+  .about-desc {
+    margin-top: 10px;
+    padding-left: 0;
+  }
+
+  .exp-section {
+    padding-left: 0;
   }
 }
 
@@ -14140,6 +14155,7 @@ hr {
 
 .tags {
   margin-top: 10px;
+  margin-bottom: 10px;
 }
 
 .tags span {
@@ -14151,11 +14167,24 @@ hr {
   display: inline-block;
 }
 
-.projects .code {
+.projectlinks {
+  gap: 10px;
+  margin-top: 10px;
+  display: flex;
+}
+
+.projectlinks .code {
   color: #00abffe0;
   cursor: pointer;
-  margin-top: 10px;
-  font-size: 14px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  box-shadow: 1.95px 1.95px 2.6px #00000026;
+}
+
+.projectlinks .code span {
+  padding: 5px 15px;
 }
 
 .contact-section {
